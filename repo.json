@@ -1,0 +1,5 @@
+{
+  "format": 4,
+  "name": "lifecycle",
+  "description": "The lifecycle plugin for daukle: the standard task names a project expects to exist."
+}
